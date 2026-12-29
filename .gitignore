@@ -1,0 +1,4 @@
+out/
+*.class
+alerts_report.json
+.DS_Store
